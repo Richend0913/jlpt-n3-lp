@@ -238,7 +238,7 @@
 </script>
 <script>
 // Language switcher: remember this page's language, and switch on change (keeps ?ref= etc.).
-(function(){var L='{{lang}}';try{localStorage.setItem('n3tango.lang',L)}catch(e){}var s=document.getElementById('lang-switch');if(!s)return;s.value=L;s.addEventListener('change',function(){var v=s.value;try{localStorage.setItem('n3tango.lang',v)}catch(e){}location.href='/'+v+'/'+location.search;});})();
+(function(){var L='{{lang}}';var s=document.getElementById('lang-switch');if(!s)return;s.value=L;s.addEventListener('change',function(){var v=s.value;try{localStorage.setItem('n3tango.lang',v)}catch(e){}location.href='/'+v+'/'+location.search;});})();
 </script>
 </body>
 </html>
