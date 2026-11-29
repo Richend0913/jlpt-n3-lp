@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1526">
+<script>
+// Language gate: 1) saved choice, 2) browser language, 3) otherwise show the picker. No IP / country lookup.
+(function(){
+  var SUP = {{supported_json}};
+  function ok(l){ return SUP.indexOf(l) !== -1; }
+  function norm(t){
+    t = String(t || '').toLowerCase();
+    if (t.indexOf('zh') === 0) return 'zh';
+    if (t.indexOf('fil') === 0) return 'tl';
+    return t.split('-')[0];
+  }
+  function go(l){
+    window.__n3GateRedirect = true;
+    document.documentElement.className += ' redirecting';
+    location.replace('/' + l + '/' + location.search + location.hash);
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('n3tango.lang'); } catch (e) {}
+  if (ok(saved)) { go(saved); return; }                       // path 1: saved choice
+  var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+  for (var i = 0; i < list.length; i++) {
+    var l = norm(list[i]);
+    if (ok(l)) { go(l); return; }                             // path 2: browser language
+  }
+  // path 3: nothing matched -> stay and show the language picker below
+})();
+</script>
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="N3 Tango">
+<title>N3 Tango — JLPT N5・N4・N3 · Choose your language</title>
+<meta name="description" content="N3 Tango: 1,000 JLPT N3 words with audio, grammar, listening, reading and mock tests. Choose your language: 日本語, English, Tiếng Việt, Bahasa Indonesia, नेपाली, မြန်မာဘာသာ, 中文, 한국어, Tagalog.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="N3 Tango">
+<meta property="og:title" content="N3 Tango — 1,000 JLPT N3 words with audio and example sentences">
+<meta property="og:description" content="1,000 JLPT N3 words with audio, grammar, listening, reading and mock tests. Available in 9 languages.">
+<link rel="canonical" href="https://n3.mimoria.jp/">
+<meta property="og:url" content="https://n3.mimoria.jp/">
+<meta property="og:image" content="https://n3.mimoria.jp/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://n3.mimoria.jp/og.png">
+{{hreflang_links}}
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html.redirecting body { visibility:hidden; }
+  body { font-family:-apple-system,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans Devanagari","Noto Sans Myanmar","Myanmar Text",sans-serif; background:#0d1526; color:#f2f5fa; line-height:1.6; min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
+  .wrap { max-width:720px; width:100%; margin:0 auto; padding:0 20px; flex:1; display:flex; flex-direction:column; justify-content:center; }
+  .brand { padding:20px 0 0; font-weight:800; font-size:20px; text-align:center; }
+  .accent { color:#ff7a1a; }
+  .hero { text-align:center; padding:28px 0 22px; }
+  h1 { font-size:56px; line-height:1.1; font-weight:900; letter-spacing:-0.5px; }
+  .sub { margin-top:10px; font-size:22px; font-weight:800; color:#ffb066; letter-spacing:1px; }
+  .globe { display:inline-flex; align-items:center; gap:8px; margin-top:16px; padding:6px 14px; border:1px solid #2a3c5f; border-radius:999px; font-size:13.5px; color:#c7d3e6; }
+  .langs { list-style:none; display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; grid-auto-rows:1fr; padding-bottom:28px; }
+  .langs a { display:flex; align-items:center; justify-content:center; min-height:64px; padding:12px 10px; background:#101f3a; border:2px solid #22365c; border-radius:14px; color:#fff; font-weight:800; font-size:19px; text-decoration:none; text-align:center; transition:border-color .15s, background .15s; }
+  .langs a:hover, .langs a:focus-visible { border-color:#ff7a1a; background:#16284a; outline:none; }
+  .langs a:active { background:#ff7a1a; border-color:#ff7a1a; }
+  noscript p { text-align:center; font-size:14px; color:#9fb2cc; padding-bottom:20px; }
+  noscript a { color:#ffb066; margin:0 6px; }
+  footer { padding:18px 0 28px; font-size:12px; color:#7e90ad; border-top:1px solid #1b2a47; text-align:center; }
+  footer a { color:#9fb2cc; }
+  @media (max-width:560px){ h1{font-size:44px} .sub{font-size:18px} .langs{grid-template-columns:1fr 1fr; gap:10px} .langs a{min-height:58px; font-size:18px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">N3 <span class="accent">Tango</span></div>
+  <div class="hero">
+    <h1>Welcome</h1>
+    <p class="sub">JLPT N5・N4・N3</p>
+    <p class="globe"><span aria-hidden="true">🌐</span> Language · 言語 · Ngôn ngữ · Bahasa · भाषा · ဘာသာစကား · 语言 · 언어 · Wika</p>
+  </div>
+  <ul class="langs" id="langs">
+{{lang_buttons}}
+  </ul>
+  <noscript><p>{{noscript_links}}</p></noscript>
+</div>
+<footer><a href="/legal/">特定商取引法に基づく表記 (Legal notice)</a> · MIMORIA Inc. (株式会社MIMORIA) · <a href="mailto:info@mimoria.jp">info@mimoria.jp</a></footer>
+<script>
+// Picker: remember the choice, then go to that language (keeps ?ref= etc.).
+(function(){document.querySelectorAll('#langs a[data-lang]').forEach(function(a){a.addEventListener('click',function(ev){var l=a.getAttribute('data-lang');try{localStorage.setItem('n3tango.lang',l)}catch(e){}ev.preventDefault();location.href='/'+l+'/'+location.search+location.hash;});});})();
+</script>
+<script data-pv-beacon>
+// Counted only when the picker is actually shown; redirected visits are counted by the language page.
+(function(){try{if(window.__n3GateRedirect)return;var q=new URLSearchParams(location.search);if(q.get('notrack')==='1')try{localStorage.setItem('n3_no_track','1')}catch(e){}try{if(localStorage.getItem('n3_no_track')==='1')return}catch(e){}if(location.hostname!=='n3.mimoria.jp')return;var b=new URLSearchParams({p:'lp',r:q.get('ref')||''}),u='https://jlpt-account.burningbros.workers.dev/hit';if(!(navigator.sendBeacon&&navigator.sendBeacon(u,b)))fetch(u,{method:'POST',body:b,keepalive:true,mode:'no-cors'}).catch(function(){});}catch(e){}})();
+</script>
+</body>
+</html>

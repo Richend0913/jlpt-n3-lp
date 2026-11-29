@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1526">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="N3 Tango">
+<title>N3 Tango — JLPT N3の単語1,000語を音声と例文で</title>
+<meta name="description" content="N3 Tango：JLPT N3の単語1,000語を音声つきで。文法・聴解・読解・模擬試験も。無料ユニットから始められ、Premiumは$29.99の買い切りです。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="N3 Tango">
+<meta property="og:title" content="N3 Tango — JLPT N3の単語1,000語を音声と例文で">
+<meta property="og:description" content="JLPT N3の単語1,000語を音声つきで。文法・聴解・読解・模擬試験も。Premiumは$29.99の買い切り。">
+<link rel="canonical" href="https://n3.mimoria.jp/ja/">
+<meta property="og:url" content="https://n3.mimoria.jp/ja/">
+<meta property="og:image" content="https://n3.mimoria.jp/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://n3.mimoria.jp/og.png">
+<link rel="alternate" hreflang="ja" href="https://n3.mimoria.jp/ja/">
+<link rel="alternate" hreflang="en" href="https://n3.mimoria.jp/en/">
+<link rel="alternate" hreflang="vi" href="https://n3.mimoria.jp/vi/">
+<link rel="alternate" hreflang="id" href="https://n3.mimoria.jp/id/">
+<link rel="alternate" hreflang="ne" href="https://n3.mimoria.jp/ne/">
+<link rel="alternate" hreflang="my" href="https://n3.mimoria.jp/my/">
+<link rel="alternate" hreflang="zh" href="https://n3.mimoria.jp/zh/">
+<link rel="alternate" hreflang="ko" href="https://n3.mimoria.jp/ko/">
+<link rel="alternate" hreflang="tl" href="https://n3.mimoria.jp/tl/">
+<link rel="alternate" hreflang="x-default" href="https://n3.mimoria.jp/">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,"Segoe UI",Roboto,"Hiragino Sans",sans-serif; background:#0d1526; color:#f2f5fa; line-height:1.7; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+  header { padding:20px 0; font-weight:800; font-size:20px; }
+  header .accent { color:#ff7a1a; }
+  .tag { font-size:11px; color:#9fb2cc; border:1px solid #2a3c5f; border-radius:999px; padding:2px 10px; margin-left:8px; vertical-align:middle; }
+  h1 { font-size:36px; line-height:1.3; font-weight:900; margin-top:14px; }
+  h1 .accent { color:#ff7a1a; }
+  .lead { margin-top:16px; color:#c7d3e6; font-size:16.5px; }
+  section { padding:34px 0; border-top:1px solid #1b2a47; }
+  h2 { font-size:23px; font-weight:900; margin-bottom:12px; }
+  h2 .accent { color:#ff7a1a; }
+  p { color:#c7d3e6; font-size:15.5px; }
+  .fixes { margin-top:16px; display:flex; flex-direction:column; gap:10px; }
+  .fixes .f { background:#0f2e17; border:1px solid #2c6e3f; border-radius:12px; padding:14px 16px; font-size:15px; }
+  .fixes .f b { color:#8fe3a8; }
+  .honest { background:#2a1a08; border:1px solid #7a4a12; border-radius:12px; padding:18px 20px; }
+  .honest b { color:#ffb066; }
+  .trybox { margin-top:22px; background:#101f3a; border:1px solid #ff7a1a; border-radius:14px; padding:20px; text-align:center; }
+  .trybtn { display:inline-block; background:#ff7a1a; color:#fff; font-weight:800; font-size:18px; text-decoration:none; padding:15px 34px; border-radius:10px; }
+  .ctas { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+  .trybtn.ghost { background:transparent; border:2px solid #ff7a1a; padding:13px 30px; }
+  .facts { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+  .facts .p { background:#101f3a; border:1px solid #22365c; border-radius:12px; padding:14px 16px; font-size:14.5px; color:#dbe5f2; }
+  .facts .p b { color:#ffb066; display:block; margin-bottom:4px; font-size:14px; }
+  footer .op { margin-top:10px; }
+  footer .op a { color:#9fb2cc; }
+  .trybox p { margin-top:10px; font-size:13.5px; color:#9fb2cc; }
+  .trybox p.a2hs { display:inline-block; margin-top:14px; padding:6px 14px; border:1px solid #2a3c5f; border-radius:999px; font-size:13px; color:#c7d3e6; }
+  .plansx { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+  .plansx .o { background:#101f3a; border:1px solid #22365c; border-radius:12px; padding:18px 20px; }
+  .plansx .o.pm { border-color:#ff7a1a; }
+  .plansx .nm { font-weight:900; font-size:17px; }
+  .plansx .pr { font-weight:900; font-size:26px; color:#ff7a1a; line-height:1.3; margin-top:4px; }
+  .plansx .pr small { font-size:14px; font-weight:700; color:#c7d3e6; }
+  .plansx .alt { font-size:13.5px; color:#9fb2cc; }
+  .plansx ul { list-style:none; margin-top:10px; display:flex; flex-direction:column; gap:6px; }
+  .plansx li { font-size:14.5px; color:#dbe5f2; padding-left:18px; position:relative; }
+  .plansx li::before { content:"✓"; position:absolute; left:0; color:#8fe3a8; font-weight:800; }
+  .plansx .o .note { font-size:13px; color:#9fb2cc; margin-top:10px; }
+  .pricenote { margin-top:16px; text-align:center; }
+  .trybox .freeline { display:inline-block; margin-top:0; margin-bottom:14px; padding:8px 14px; border-radius:999px; background:#ff7a1a22; border:1px solid #ff7a1a; color:#fff; font-weight:800; font-size:15.5px; }
+  .freeprice { margin-top:10px; padding:12px 16px; border:1px solid #ff7a1a; border-radius:10px; background:#101f3a; color:#fff; font-weight:800; font-size:17px; text-align:center; }
+  .pricenote p { font-size:14.5px; }
+  .pricenote .trybtn { margin-top:12px; font-size:16px; padding:13px 28px; }
+  footer { padding:24px 0 40px; font-size:12px; color:#7e90ad; border-top:1px solid #1b2a47; }
+  footer nav { margin-bottom:10px; }
+  footer nav a { color:#9fb2cc; margin-right:14px; font-size:13px; }
+  @media (max-width:680px){ h1{font-size:28px} .facts{grid-template-columns:1fr} .plansx{grid-template-columns:1fr} }
+  .dl { margin-top:16px; display:flex; flex-direction:column; gap:10px; }
+  .dl .d { background:#101f3a; border:1px solid #22365c; border-radius:12px; padding:16px 18px; display:grid; grid-template-columns:1fr auto; gap:6px 18px; align-items:center; }
+  .dl .hd { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:2px 14px; }
+  .dl .nm { font-weight:900; font-size:16.5px; }
+  .dl .pr { font-weight:900; font-size:17px; color:#ffb066; white-space:nowrap; }
+  .dl .ds { grid-column:1; font-size:14.5px; color:#c7d3e6; }
+  .dl .trybtn { grid-column:2; grid-row:1 / span 2; font-size:15px; padding:10px 20px; white-space:nowrap; }
+  .dlnote { margin-top:16px; font-size:14.5px; }
+  @media (max-width:680px){ .dl .d{grid-template-columns:1fr} .dl .trybtn{grid-column:1; grid-row:auto; justify-self:start; margin-top:6px} }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  #lang-switch { font:inherit; font-size:14px; font-weight:700; color:#f2f5fa; background:#101f3a; border:1px solid #ff7a1a; border-radius:999px; padding:6px 30px 6px 14px; cursor:pointer; max-width:52%; -webkit-appearance:none; appearance:none; background-image:linear-gradient(45deg,transparent 50%,#ff7a1a 50%),linear-gradient(135deg,#ff7a1a 50%,transparent 50%); background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%; background-size:5px 5px,5px 5px; background-repeat:no-repeat; }
+  #lang-switch:focus-visible { outline:2px solid #ffb066; outline-offset:2px; }
+  #lang-switch option { background:#101f3a; color:#f2f5fa; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span class="brand">N3 <span class="accent">Tango</span></span><select id="lang-switch" aria-label="言語">
+    <option value="ja" lang="ja" selected>日本語</option>
+    <option value="en" lang="en">English</option>
+    <option value="vi" lang="vi">Tiếng Việt</option>
+    <option value="id" lang="id">Bahasa Indonesia</option>
+    <option value="ne" lang="ne">नेपाली</option>
+    <option value="my" lang="my">မြန်မာဘာသာ</option>
+    <option value="zh" lang="zh">中文</option>
+    <option value="ko" lang="ko">한국어</option>
+    <option value="tl" lang="tl">Tagalog</option>
+  </select></header>
+
+  <h1>JLPT N3の単語1,000語を、<br><span class="accent">音声</span>と例文で。</h1>
+  <p class="lead">N3 Tangoは、N3だけに絞った小さな学習アプリです。1,000語すべてに標準的な日本語の音声と例文があり、JLPT形式の文法・聴解・読解・模擬試験も入っています。</p>
+
+  <div class="trybox">
+    <div class="ctas">
+      <a class="trybtn" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Premiumを購入 — $29.99（買い切り）</a>
+      <a class="trybtn ghost" href="/app/">アプリを開く（無料ユニット）</a>
+    </div>
+    <p>音声・クイズ・間隔反復つきのN3単語1,000語を、ブラウザでそのまま。インストールは不要です。 <span data-paid>最初のユニットは無料です。</span></p>
+    <p class="a2hs">アプリストアは不要。ホーム画面に追加すればアプリのように使え、オフラインでも動きます。</p>
+  </div>
+
+  <section>
+    <h2>アプリの<span class="accent">中身</span></h2>
+    <div class="facts">
+      <div class="p"><b>N3単語1,000語</b>N3の語彙だけを50ユニットに収録。各語に読み・意味・例文がついています。</div>
+      <div class="p"><b>全単語に音声</b>1,000語すべての単語と例文に、標準的な日本語の音声（VOICEVOX）がついています。</div>
+      <div class="p"><b>本番形式の模擬試験</b>JLPT N3の3科目（語彙、文法・読解、聴解）の形式で模擬試験を収録。実際の合格基準（各科目19/60、総合95/180）で採点します。</div>
+      <div class="p"><b>聴解と読解</b>文法ユニットに加えて、聴解の会話40本と読解の文章18本。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>ここが<span class="accent">違います</span></h2>
+    <div class="fixes">
+      <div class="f"><b>全単語に例文。</b> 1,000語それぞれに読み・意味・例文があり、単語と例文の両方に音声がつきます。</div>
+      <div class="f"><b>N3だけ。</b> N3の語彙と漢字のみ。N1・N2の内容は混ざっていません。</div>
+      <div class="f"><b>完全オフライン。</b> 一度ダウンロードすれば、飛行機でも電車でも、どこでも学習できます。任意の無料アカウントで、端末間の進捗を同期できます。</div>
+      <div class="f"><b>広告なし。しつこい通知なし。</b> 有料ユーザーに広告が表示されることは一切ありません。</div>
+      <div class="f"><b>価格はひとつ、支払いは一度。</b> $29.99の買い切りでずっと使えます。サブスクなし、解約の手間なし、紛らわしい仕掛けもありません。</div>
+      <div class="f"><b>試験に合わせた設計。</b> 次回のJLPT（毎年7月と12月に実施）までのカウントダウンと、試験日までに1,000語を終えられる学習ペース。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Premium<span class="accent">販売中</span></h2>
+    <div class="honest">
+      <p><b>$29.99、一度払うだけ。</b> 下のボタンから購入すると、全ユニットがずっと使えるようになります。サブスクなし、解約の手間もありません。まず試したい方は、Webアプリの無料ユニットをアカウントなしでどうぞ。</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>料金</h2>
+    <p class="freeprice" data-paid>一回払い — サブスクなし</p>
+    <div class="plansx">
+      <div class="o">
+        <div class="nm">無料</div>
+        <div class="pr">$0</div>
+        <ul>
+          <li>単語・文法ユニット1〜2</li>
+          <li>聴解の会話10本</li>
+          <li>読解の文章5本</li>
+          <li>模擬試験</li>
+        </ul>
+        <p class="note">アカウント不要。任意の無料アカウントで、端末間の進捗を同期できます。</p>
+      </div>
+      <div class="o pm">
+        <div class="nm">買い切り</div>
+        <div class="pr">$29.99 <small>一回払い</small></div>
+        <div class="alt">買い切り $29.99 — 一度払えばずっと学べます</div>
+        <ul>
+          <li>単語ユニット全50</li>
+          <li>文法ユニットすべて</li>
+          <li>聴解の会話全40本</li>
+          <li>読解の文章全18本</li>
+          <li>模擬試験フルセット</li>
+          <li>オフライン対応</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pricenote">
+      <p data-paid>買い切りのPremiumは$29.99の一回払いです。決済はStripeで安全に行われます。</p>
+      <div class="ctas" style="margin-top:12px">
+        <a class="trybtn" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Premiumを購入 — $29.99（買い切り）</a>
+        <a class="trybtn ghost" href="/app/">アプリを開く（無料ユニット）</a>
+      </div>
+      <p style="margin-top:12px;font-size:13.5px;color:#9fb2cc">無料アカウントをお持ちの方は、購入前にこの端末でアプリにサインインしておくと、Premiumが自動で有効になります。アカウントなしで購入した場合は、支払いに使ったメールアドレスでアプリ内からアカウントを作成すると、Premiumが自動で有効になります。 お問い合わせ： <a href="mailto:info@mimoria.jp" style="color:#c7d3e6">info@mimoria.jp</a>.</p>
+    </div>
+  </section>
+
+  <section id="downloads">
+    <h2>ファイルで学びたい方は<span class="accent">ダウンロード版</span>を</h2>
+    <p>アプリと同じN3の学習内容を、一度ダウンロードすればずっと手元に残るファイルとして販売しています。アカウントもアプリも不要で、記載のない限りインストールもいりません。販売は日本のネットショップBASEで、お支払いは日本円です。</p>
+    <div class="dl">
+      <div class="d">
+        <div class="hd"><span class="nm">JLPT N3 Quick Check Pack (PDF)</span><span class="pr">¥100</span></div>
+        <p class="ds">19ページのコンパクトな復習ファイル。最重要のN3単語100語（例文つき）、重要文法20項目、印刷して使える試験当日のチェックリスト。</p>
+        <a class="trybtn ghost" href="https://richend.base.shop/items/167373699" target="_blank" rel="noopener">BASEで購入</a>
+      </div>
+      <div class="d">
+        <div class="hd"><span class="nm">JLPT N3 Vocabulary Book (PDF)</span><span class="pr">¥1,480</span></div>
+        <p class="ds">N3単語1,000語すべてを、漢字・読み・英語の意味・例文つきで収録。154ページ、印刷にもタブレットでの閲覧にも。</p>
+        <a class="trybtn ghost" href="https://richend.base.shop/items/167287883" target="_blank" rel="noopener">BASEで購入</a>
+      </div>
+      <div class="d">
+        <div class="hd"><span class="nm">JLPT N3 Mock Test Set</span><span class="pr">¥980</span></div>
+        <p class="ds">本番形式の模擬試験1回分。語彙、文法・読解、聴解にわたる32問に、聴解用MP3、詳しい解答解説、解答用紙、採点表がつきます。</p>
+        <a class="trybtn ghost" href="https://richend.base.shop/items/167287910" target="_blank" rel="noopener">BASEで購入</a>
+      </div>
+      <div class="d">
+        <div class="hd"><span class="nm">JLPT N3 Anki Deck</span><span class="pr">¥1,980</span></div>
+        <p class="ds">1,000語すべてをAnkiのフラッシュカードに。音声2,000本（単語＋例文、VOICEVOXの読み上げ音声）つきで、無料のAnkiアプリで間隔反復学習ができます。</p>
+        <a class="trybtn ghost" href="https://richend.base.shop/items/167287942" target="_blank" rel="noopener">BASEで購入</a>
+      </div>
+    </div>
+    <p class="dlnote">全ユニット・文法・読解・聴解・進捗同期・オフライン学習まで揃ったフルコースなら、アプリをどうぞ： <a href="#pricing" style="color:#ffb066">Premium、$29.99（買い切り）</a>.</p>
+  </section>
+
+  <section id="start-free">
+    <h2>JLPTはこれから？ N5・N4から<span class="accent">無料でスタート</span></h2>
+    <p>まだN3は早いという方は、まずMina先生と学びましょう。JLPT Tangoでは、N5・N4・N3の単語を扱う短いクイズ動画を毎日1本投稿しています。動画はYouTubeとTikTokで無料、アカウントもアプリも不要です。</p>
+    <div class="ctas" style="margin-top:16px">
+      <a class="trybtn ghost" href="https://www.youtube.com/@N3Tango" target="_blank" rel="noopener">▶ YouTube: JLPT Tango</a>
+      <a class="trybtn ghost" href="https://www.tiktok.com/@n3.tango" target="_blank" rel="noopener">♪ TikTok: @n3.tango</a>
+    </div>
+    <p style="margin-top:14px;font-size:14.5px;text-align:center">N3に進む準備ができたら、次のステップはN3 Tangoです： <a href="/app/" style="color:#ffb066">無料ユニットを開く</a>.</p>
+  </section>
+
+  <footer>
+    <nav><a href="/vocabulary/">JLPT N3 単語リスト（英語）</a><a href="/guide/">JLPT N3 試験ガイド（英語）</a><a href="/legal/">特定商取引法に基づく表記</a></nav>
+    <div class="op">運営：株式会社MIMORIA（MIMORIA Inc.） — お問い合わせ： <a href="mailto:info@mimoria.jp">info@mimoria.jp</a></div>
+  </footer>
+</div>
+<script>
+// Signed-in app account on this origin: tag the buy link so the purchase unlocks Premium automatically.
+(function(){try{var a=JSON.parse(localStorage.getItem('n3tango.account.v1'));if(!a||!a.token||!(a.exp*1000>Date.now()))return;var p=a.token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');var sub=JSON.parse(atob(p+'==='.slice((p.length+3)%4))).sub;if(typeof sub!=='string'||!sub)return;document.querySelectorAll('a[data-buy]').forEach(function(l){l.href=l.href.split('?')[0]+'?client_reference_id='+encodeURIComponent(sub)+(a.email?'&prefilled_email='+encodeURIComponent(a.email):'');});}catch(e){}})();
+</script>
+<script>
+(function(){var r=new URLSearchParams(location.search).get('ref');if(!r)return;document.querySelectorAll('a[href="/app/"]').forEach(function(a){a.href='/app/?ref='+encodeURIComponent(r);});})();
+</script>
+<script data-pv-beacon>
+(function(){try{var q=new URLSearchParams(location.search);if(q.get('notrack')==='1')try{localStorage.setItem('n3_no_track','1')}catch(e){}try{if(localStorage.getItem('n3_no_track')==='1')return}catch(e){}if(location.hostname!=='n3.mimoria.jp')return;var b=new URLSearchParams({p:'lp',r:q.get('ref')||''}),u='https://jlpt-account.burningbros.workers.dev/hit';if(!(navigator.sendBeacon&&navigator.sendBeacon(u,b)))fetch(u,{method:'POST',body:b,keepalive:true,mode:'no-cors'}).catch(function(){});}catch(e){}})();
+</script>
+<script>
+(function () {
+  var FREE_UNTIL = '2026-11-23T00:00:00+09:00'; // free period ended early (owner, 2026-11-23)
+  if (Date.now() < Date.parse(FREE_UNTIL) + 1000) return;
+  document.querySelectorAll('[data-free]').forEach(function (e) { e.remove(); });
+  document.querySelectorAll('[data-paid]').forEach(function (e) { e.hidden = false; });
+})();
+</script>
+<script>
+// Language switcher: remember this page's language, and switch on change (keeps ?ref= etc.).
+(function(){var L='ja';try{localStorage.setItem('n3tango.lang',L)}catch(e){}var s=document.getElementById('lang-switch');if(!s)return;s.value=L;s.addEventListener('change',function(){var v=s.value;try{localStorage.setItem('n3tango.lang',v)}catch(e){}location.href='/'+v+'/'+location.search;});})();
+</script>
+</body>
+</html>
