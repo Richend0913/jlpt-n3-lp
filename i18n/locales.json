@@ -142,6 +142,17 @@
     "ko": "앱스토어가 필요 없어요 — 홈 화면에 추가하면 앱처럼, 오프라인에서도 쓸 수 있습니다.",
     "tl": "Hindi kailangan ng app store — idagdag ito sa Home Screen at gagana itong parang app, kahit offline."
   },
+  "exam_banner": {
+    "ja": "<b>JLPT本番は12月6日、あと6日。</b>¥100の Quick Check Pack と無料の模擬試験で、最後の仕上げを。",
+    "en": "<b>JLPT is on December 6 — just 6 days left.</b> Do your final check with the ¥100 Quick Check Pack and the free mock test.",
+    "vi": "<b>Kỳ thi JLPT ngày 6/12 — chỉ còn 6 ngày.</b> Hãy ôn lại lần cuối với Quick Check Pack ¥100 và đề thi thử miễn phí.",
+    "id": "<b>JLPT tanggal 6 Desember — tinggal 6 hari lagi.</b> Lakukan pengecekan terakhir dengan Quick Check Pack ¥100 dan tes simulasi gratis.",
+    "ne": "<b>JLPT डिसेम्बर 6 मा — अब 6 दिन मात्र बाँकी।</b> ¥100 को Quick Check Pack र निःशुल्क नमुना परीक्षाले अन्तिम तयारी जाँच गर्नुहोस्।",
+    "my": "<b>JLPT စာမေးပွဲက ဒီဇင်ဘာ 6 ရက် — 6 ရက်သာ လိုပါတော့သည်။</b> ¥100 Quick Check Pack နှင့် အခမဲ့ စမ်းသပ်စာမေးပွဲဖြင့် နောက်ဆုံးအကြိမ် ပြန်စစ်ဆေးလိုက်ပါ။",
+    "zh": "<b>JLPT 考试在 12 月 6 日，只剩 6 天。</b>用 ¥100 的 Quick Check Pack 和免费模拟考试，做好最后的查漏补缺。",
+    "ko": "<b>JLPT 시험은 12월 6일, 이제 6일 남았습니다.</b> ¥100 Quick Check Pack과 무료 모의고사로 마지막 점검을 하세요.",
+    "tl": "<b>Sa Disyembre 6 na ang JLPT — 6 na araw na lang.</b> Gawin ang huling review gamit ang ¥100 Quick Check Pack at ang libreng mock test."
+  },
   "inside_h2": {
     "ja": "アプリの<span class=\"accent\">中身</span>",
     "en": "What's <span class=\"accent\">inside</span>",
@@ -669,6 +680,17 @@
     "zh": "19 页的精简复习文件：最重要的 100 个 N3 单词（附例句）、20 个核心语法句型，以及可打印的考试当天检查清单。",
     "ko": "19페이지 분량의 간결한 복습 파일: 가장 중요한 N3 단어 100개(예문 포함), 핵심 문법 패턴 20개, 인쇄해서 쓰는 시험 당일 체크리스트.",
     "tl": "Maikling 19-pahinang review file: ang 100 pinakamahalagang salitang N3 na may halimbawang pangungusap, 20 pangunahing grammar pattern, at checklist para sa araw ng exam na puwedeng i-print."
+  },
+  "dl_1_note": {
+    "ja": "試験直前の最終チェック用に。",
+    "en": "Made for the final days before the exam.",
+    "vi": "Dành cho những ngày cuối cùng trước kỳ thi.",
+    "id": "Dibuat untuk hari-hari terakhir menjelang ujian.",
+    "ne": "परीक्षाअघिका अन्तिम दिनहरूका लागि बनाइएको।",
+    "my": "စာမေးပွဲမတိုင်မီ နောက်ဆုံးရက်များအတွက် ရည်ရွယ်ပြုလုပ်ထားသည်။",
+    "zh": "专为考前最后几天准备。",
+    "ko": "시험 직전 마지막 며칠을 위해 만들었습니다.",
+    "tl": "Ginawa para sa mga huling araw bago ang exam."
   },
   "dl_2_ds": {
     "ja": "N3単語1,000語すべてを、漢字・読み・英語の意味・例文つきで収録。154ページ、印刷にもタブレットでの閲覧にも。",
