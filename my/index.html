@@ -99,6 +99,13 @@
   #lang-switch { font:inherit; font-size:14px; font-weight:700; color:#f2f5fa; background:#101f3a; border:1px solid #ff7a1a; border-radius:999px; padding:6px 30px 6px 14px; cursor:pointer; max-width:52%; -webkit-appearance:none; appearance:none; background-image:linear-gradient(45deg,transparent 50%,#ff7a1a 50%),linear-gradient(135deg,#ff7a1a 50%,transparent 50%); background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%; background-size:5px 5px,5px 5px; background-repeat:no-repeat; }
   #lang-switch:focus-visible { outline:2px solid #ffb066; outline-offset:2px; }
   #lang-switch option { background:#101f3a; color:#f2f5fa; }
+  .shots { display:flex; justify-content:center; gap:16px; margin-top:22px; }
+  .shots img { display:block; width:calc(50% - 8px); max-width:260px; height:auto; border:3px solid #22365c; border-radius:22px; box-shadow:0 10px 28px rgba(0,0,0,.45); background:#f1ece1; }
+  @media (max-width:680px){ .shots{gap:10px} .shots img{width:calc(50% - 5px); border-radius:16px; border-width:2px} }
+  .dl .d.hot { border:2px solid #ff7a1a; background:#1a2440; box-shadow:0 0 0 4px #ff7a1a1f; }
+  .dl .d.hot .trybtn { grid-row:2 / span 2; }
+  .dl .d.hot .badge { grid-column:1 / -1; grid-row:1; justify-self:start; display:inline-block; padding:3px 12px; border-radius:999px; background:#ff7a1a; color:#fff; font-size:12.5px; font-weight:800; line-height:1.5; }
+  @media (max-width:680px){ .dl .d.hot .trybtn{grid-row:auto} }
 </style>
 </head>
 <body>
@@ -119,10 +126,15 @@
   <p class="lead">N3 Tango သည် N3 အတွက်သာ သီးသန့်ပြုလုပ်ထားသော လေ့လာရေးအက်ပ်လေးတစ်ခုဖြစ်သည်။ စံဂျပန်အသံနှင့် ဥပမာဝါကျပါသော စကားလုံး 1,000 လုံးအပြင် JLPT ပုံစံအတိုင်း သဒ္ဒါ၊ နားထောင်ခြင်း၊ စာဖတ်ခြင်းနှင့် စမ်းသပ်စာမေးပွဲများလည်း ပါဝင်သည်။</p>
   <p class="exam-banner"><b>JLPT စာမေးပွဲက ဒီဇင်ဘာ 6 ရက် — 6 ရက်သာ လိုပါတော့သည်။</b> ¥100 Quick Check Pack နှင့် အခမဲ့ စမ်းသပ်စာမေးပွဲဖြင့် နောက်ဆုံးအကြိမ် ပြန်စစ်ဆေးလိုက်ပါ။</p>
 
+  <div class="shots">
+    <img src="/assets/app-card.png" width="640" height="821" loading="lazy" alt="စကားလုံးကတ် မျက်နှာပြင်">
+    <img src="/assets/app-quiz.png" width="640" height="821" loading="lazy" alt="ကွစ် မေးခွန်း မျက်နှာပြင်">
+  </div>
+
   <div class="trybox">
     <div class="ctas">
-      <a class="trybtn" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Premium ဝယ်ရန် — တစ်ကြိမ်တည်း $29.99</a>
-      <a class="trybtn ghost" href="/app/">အက်ပ်ကိုဖွင့်ရန် (အခမဲ့ယူနစ်များ)</a>
+      <a class="trybtn" href="/app/">အက်ပ်ကိုဖွင့်ရန် (အခမဲ့ယူနစ်များ)</a>
+      <a class="trybtn ghost" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Premium ဝယ်ရန် — တစ်ကြိမ်တည်း $29.99</a>
     </div>
     <p>အသံ၊ quiz နှင့် အချိန်ခြား၍ ပြန်လေ့ကျင့်ခြင်းပါသော N3 စကားလုံး 1,000 လုံး — browser ထဲမှာပင် တိုက်ရိုက်၊ ထည့်သွင်းစရာမလိုပါ။ <span data-paid>ပထမယူနစ်များ အခမဲ့ဖြစ်သည်။</span></p>
     <p class="a2hs">App Store မလိုပါ — Home Screen သို့ထည့်လိုက်ရုံဖြင့် အက်ပ်တစ်ခုလို၊ အင်တာနက်မရှိလည်း အသုံးပြုနိုင်သည်။</p>
@@ -147,6 +159,9 @@
       <div class="f"><b>ကြော်ငြာမရှိ။ အသိပေးချက် အနှောင့်အယှက်မရှိ။</b> ငွေပေးသုံးစွဲသူများကို ကြော်ငြာ ဘယ်တော့မှ မပြပါ။</div>
       <div class="f"><b>ဈေးနှုန်းတစ်ခု၊ တစ်ကြိမ်သာပေး။</b> တစ်သက်တာအသုံးပြုခွင့်အတွက် တစ်ကြိမ်တည်း $29.99။ လစဉ်ကြေးမရှိ၊ ပယ်ဖျက်စရာမလို၊ လှည့်ကွက်မရှိ။</div>
       <div class="f"><b>စာမေးပွဲကို ဗဟိုပြုထားသည်။</b> နောက် JLPT (နှစ်စဉ် ဇူလိုင်နှင့် ဒီဇင်ဘာတွင် ကျင်းပ) အထိ ရက်ရေတွက်ပြပေးပြီး စာမေးပွဲနေ့မတိုင်မီ စကားလုံး 1,000 လုံးလုံး ပြီးအောင် လေ့လာနှုန်းကို ညှိပေးသည်။</div>
+    </div>
+    <div class="ctas" style="margin:20px 0 6px">
+      <a class="trybtn" href="/app/">အက်ပ်ကိုဖွင့်ရန် (အခမဲ့ယူနစ်များ)</a>
     </div>
   </section>
 
@@ -200,7 +215,8 @@
     <h2>ဖိုင်ဖြင့် လေ့လာလိုပါသလား။ <span class="accent">ဒေါင်းလုဒ်များ ရယူပါ</span></h2>
     <p>အက်ပ်ထဲကအတိုင်း N3 လေ့လာရေးအကြောင်းအရာကို တစ်ကြိမ်ဒေါင်းလုဒ်လုပ်ပြီး အမြဲသိမ်းထားနိုင်သော ဖိုင်များအဖြစ် ရောင်းချပါသည် — အကောင့်မလို၊ အက်ပ်မလို၊ ဖော်ပြထားခြင်းမရှိလျှင် ဘာမှထည့်သွင်းစရာမလိုပါ။ ဂျပန် online ဈေးကွက် BASE တွင် ရောင်းချပြီး ယန်းဖြင့် ငွေပေးချေရပါသည်။</p>
     <div class="dl">
-      <div class="d">
+      <div class="d hot">
+        <span class="badge">စာမေးပွဲမတိုင်မီ နောက်ဆုံးပြင်ဆင်ရန် အကောင်းဆုံး</span>
         <div class="hd"><span class="nm">JLPT N3 Quick Check Pack (PDF)</span><span class="pr">¥100</span></div>
         <p class="ds">စာမျက်နှာ 19 မျက်နှာပါ ကျစ်လျစ်သော ပြန်လည်လေ့လာရေးဖိုင် — ဥပမာဝါကျပါသော အရေးအကြီးဆုံး N3 စကားလုံး 100၊ အဓိကသဒ္ဒါပုံစံ 20 နှင့် ပုံနှိပ်သုံးနိုင်သော စာမေးပွဲနေ့ စစ်ဆေးစာရင်း။</p>
         <p class="dnote">စာမေးပွဲမတိုင်မီ နောက်ဆုံးရက်များအတွက် ရည်ရွယ်ပြုလုပ်ထားသည်။</p>

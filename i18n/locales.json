@@ -153,6 +153,28 @@
     "ko": "<b>JLPT 시험은 12월 6일, 이제 6일 남았습니다.</b> ¥100 Quick Check Pack과 무료 모의고사로 마지막 점검을 하세요.",
     "tl": "<b>Sa Disyembre 6 na ang JLPT — 6 na araw na lang.</b> Gawin ang huling review gamit ang ¥100 Quick Check Pack at ang libreng mock test."
   },
+  "shot1_alt": {
+    "ja": "単語カード画面",
+    "en": "Word card screen",
+    "vi": "Màn hình thẻ từ vựng",
+    "id": "Layar kartu kosakata",
+    "ne": "शब्द कार्ड स्क्रिन",
+    "my": "စကားလုံးကတ် မျက်နှာပြင်",
+    "zh": "单词卡界面",
+    "ko": "단어 카드 화면",
+    "tl": "Screen ng word card"
+  },
+  "shot2_alt": {
+    "ja": "クイズ画面",
+    "en": "Quiz screen",
+    "vi": "Màn hình câu đố",
+    "id": "Layar kuis",
+    "ne": "क्विज स्क्रिन",
+    "my": "ကွစ် မေးခွန်း မျက်နှာပြင်",
+    "zh": "测验界面",
+    "ko": "퀴즈 화면",
+    "tl": "Screen ng quiz"
+  },
   "inside_h2": {
     "ja": "アプリの<span class=\"accent\">中身</span>",
     "en": "What's <span class=\"accent\">inside</span>",
@@ -669,6 +691,17 @@
     "zh": "与应用相同的 N3 学习内容，以文件形式出售，下载一次即可永久保存——无需账户、无需应用，除特别注明外无需安装任何东西。在日本网店平台 BASE 销售，以日元结算。",
     "ko": "앱과 같은 N3 학습 내용을 한 번 다운로드해 계속 보관할 수 있는 파일로 판매합니다. 계정도 앱도 필요 없고, 별도 표시가 없으면 설치할 것도 없습니다. 일본 온라인 마켓 BASE에서 판매하며, 결제는 엔화로 진행됩니다.",
     "tl": "Parehong N3 na nilalaman ng app, ibinebenta bilang file na isang beses mong ida-download at sa iyo na — walang account, walang app, walang kailangang i-install maliban kung nakasaad. Ibinebenta sa BASE, isang online marketplace sa Japan; sa yen ang bayad."
+  },
+  "dl_1_badge": {
+    "ja": "試験直前におすすめ",
+    "en": "Best for final prep",
+    "vi": "Phù hợp ôn tập sát ngày thi",
+    "id": "Cocok untuk persiapan akhir",
+    "ne": "परीक्षाअघिको अन्तिम तयारीका लागि उत्तम",
+    "my": "စာမေးပွဲမတိုင်မီ နောက်ဆုံးပြင်ဆင်ရန် အကောင်းဆုံး",
+    "zh": "考前冲刺推荐",
+    "ko": "시험 직전 추천",
+    "tl": "Swak sa huling review bago ang exam"
   },
   "dl_1_ds": {
     "ja": "19ページのコンパクトな復習ファイル。最重要のN3単語100語（例文つき）、重要文法20項目、印刷して使える試験当日のチェックリスト。",

@@ -90,6 +90,13 @@
   #lang-switch { font:inherit; font-size:14px; font-weight:700; color:#f2f5fa; background:#101f3a; border:1px solid #ff7a1a; border-radius:999px; padding:6px 30px 6px 14px; cursor:pointer; max-width:52%; -webkit-appearance:none; appearance:none; background-image:linear-gradient(45deg,transparent 50%,#ff7a1a 50%),linear-gradient(135deg,#ff7a1a 50%,transparent 50%); background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%; background-size:5px 5px,5px 5px; background-repeat:no-repeat; }
   #lang-switch:focus-visible { outline:2px solid #ffb066; outline-offset:2px; }
   #lang-switch option { background:#101f3a; color:#f2f5fa; }
+  .shots { display:flex; justify-content:center; gap:16px; margin-top:22px; }
+  .shots img { display:block; width:calc(50% - 8px); max-width:260px; height:auto; border:3px solid #22365c; border-radius:22px; box-shadow:0 10px 28px rgba(0,0,0,.45); background:#f1ece1; }
+  @media (max-width:680px){ .shots{gap:10px} .shots img{width:calc(50% - 5px); border-radius:16px; border-width:2px} }
+  .dl .d.hot { border:2px solid #ff7a1a; background:#1a2440; box-shadow:0 0 0 4px #ff7a1a1f; }
+  .dl .d.hot .trybtn { grid-row:2 / span 2; }
+  .dl .d.hot .badge { grid-column:1 / -1; grid-row:1; justify-self:start; display:inline-block; padding:3px 12px; border-radius:999px; background:#ff7a1a; color:#fff; font-size:12.5px; font-weight:800; line-height:1.5; }
+  @media (max-width:680px){ .dl .d.hot .trybtn{grid-row:auto} }
 </style>
 </head>
 <body>
@@ -102,10 +109,15 @@
   <p class="lead">{{hero_lead}}</p>
   <p class="exam-banner">{{exam_banner}}</p>
 
+  <div class="shots">
+    <img src="/assets/app-card.png" width="640" height="821" loading="lazy" alt="{{shot1_alt}}">
+    <img src="/assets/app-quiz.png" width="640" height="821" loading="lazy" alt="{{shot2_alt}}">
+  </div>
+
   <div class="trybox">
     <div class="ctas">
-      <a class="trybtn" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">{{cta_buy}}</a>
-      <a class="trybtn ghost" href="/app/">{{cta_open}}</a>
+      <a class="trybtn" href="/app/">{{cta_open}}</a>
+      <a class="trybtn ghost" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">{{cta_buy}}</a>
     </div>
     <p>{{try_desc}} <span data-paid>{{try_free}}</span></p>
     <p class="a2hs">{{try_a2hs}}</p>
@@ -130,6 +142,9 @@
       <div class="f"><b>{{diff_4_t}}</b> {{diff_4_d}}</div>
       <div class="f"><b>{{diff_5_t}}</b> {{diff_5_d}}</div>
       <div class="f"><b>{{diff_6_t}}</b> {{diff_6_d}}</div>
+    </div>
+    <div class="ctas" style="margin:20px 0 6px">
+      <a class="trybtn" href="/app/">{{cta_open}}</a>
     </div>
   </section>
 
@@ -183,7 +198,8 @@
     <h2>{{dl_h2}}</h2>
     <p>{{dl_intro}}</p>
     <div class="dl">
-      <div class="d">
+      <div class="d hot">
+        <span class="badge">{{dl_1_badge}}</span>
         <div class="hd"><span class="nm">JLPT N3 Quick Check Pack (PDF)</span><span class="pr">¥100</span></div>
         <p class="ds">{{dl_1_ds}}</p>
         <p class="dnote">{{dl_1_note}}</p>

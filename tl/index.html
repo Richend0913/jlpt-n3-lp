@@ -99,6 +99,13 @@
   #lang-switch { font:inherit; font-size:14px; font-weight:700; color:#f2f5fa; background:#101f3a; border:1px solid #ff7a1a; border-radius:999px; padding:6px 30px 6px 14px; cursor:pointer; max-width:52%; -webkit-appearance:none; appearance:none; background-image:linear-gradient(45deg,transparent 50%,#ff7a1a 50%),linear-gradient(135deg,#ff7a1a 50%,transparent 50%); background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%; background-size:5px 5px,5px 5px; background-repeat:no-repeat; }
   #lang-switch:focus-visible { outline:2px solid #ffb066; outline-offset:2px; }
   #lang-switch option { background:#101f3a; color:#f2f5fa; }
+  .shots { display:flex; justify-content:center; gap:16px; margin-top:22px; }
+  .shots img { display:block; width:calc(50% - 8px); max-width:260px; height:auto; border:3px solid #22365c; border-radius:22px; box-shadow:0 10px 28px rgba(0,0,0,.45); background:#f1ece1; }
+  @media (max-width:680px){ .shots{gap:10px} .shots img{width:calc(50% - 5px); border-radius:16px; border-width:2px} }
+  .dl .d.hot { border:2px solid #ff7a1a; background:#1a2440; box-shadow:0 0 0 4px #ff7a1a1f; }
+  .dl .d.hot .trybtn { grid-row:2 / span 2; }
+  .dl .d.hot .badge { grid-column:1 / -1; grid-row:1; justify-self:start; display:inline-block; padding:3px 12px; border-radius:999px; background:#ff7a1a; color:#fff; font-size:12.5px; font-weight:800; line-height:1.5; }
+  @media (max-width:680px){ .dl .d.hot .trybtn{grid-row:auto} }
 </style>
 </head>
 <body>
@@ -119,10 +126,15 @@
   <p class="lead">Ang N3 Tango ay maliit na app pang-aral na para lang sa N3: 1,000 salita na may standard na Japanese audio at halimbawang pangungusap, kasama ang grammar, pakikinig, pagbasa at mock test sa format ng JLPT.</p>
   <p class="exam-banner"><b>Sa Disyembre 6 na ang JLPT — 6 na araw na lang.</b> Gawin ang huling review gamit ang ¥100 Quick Check Pack at ang libreng mock test.</p>
 
+  <div class="shots">
+    <img src="/assets/app-card.png" width="640" height="821" loading="lazy" alt="Screen ng word card">
+    <img src="/assets/app-quiz.png" width="640" height="821" loading="lazy" alt="Screen ng quiz">
+  </div>
+
   <div class="trybox">
     <div class="ctas">
-      <a class="trybtn" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Kunin ang Premium — $29.99, isang bayad lang</a>
-      <a class="trybtn ghost" href="/app/">Buksan ang app (libreng unit)</a>
+      <a class="trybtn" href="/app/">Buksan ang app (libreng unit)</a>
+      <a class="trybtn ghost" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Kunin ang Premium — $29.99, isang bayad lang</a>
     </div>
     <p>1,000 salitang N3 na may audio, quiz at spaced repetition — sa browser mo mismo, walang kailangang i-install. <span data-paid>Libre ang mga unang unit.</span></p>
     <p class="a2hs">Hindi kailangan ng app store — idagdag ito sa Home Screen at gagana itong parang app, kahit offline.</p>
@@ -147,6 +159,9 @@
       <div class="f"><b>Walang ads. Walang spam na notification.</b> Hindi kailanman pinapakitaan ng ads ang mga nagbayad. Kailanman.</div>
       <div class="f"><b>Isang presyo, isang bayad.</b> $29.99, isang bayad para sa habambuhay na access. Walang subscription, walang kailangang i-cancel, walang panlilinlang.</div>
       <div class="f"><b>Ginawa para sa exam.</b> Countdown sa susunod na JLPT (tuwing Hulyo at Disyembre) at bilis ng pag-aaral na tatapos sa lahat ng 1,000 salita bago ang araw ng exam.</div>
+    </div>
+    <div class="ctas" style="margin:20px 0 6px">
+      <a class="trybtn" href="/app/">Buksan ang app (libreng unit)</a>
     </div>
   </section>
 
@@ -200,7 +215,8 @@
     <h2>Mas gusto mo ng file? <span class="accent">Kunin ang mga download</span></h2>
     <p>Parehong N3 na nilalaman ng app, ibinebenta bilang file na isang beses mong ida-download at sa iyo na — walang account, walang app, walang kailangang i-install maliban kung nakasaad. Ibinebenta sa BASE, isang online marketplace sa Japan; sa yen ang bayad.</p>
     <div class="dl">
-      <div class="d">
+      <div class="d hot">
+        <span class="badge">Swak sa huling review bago ang exam</span>
         <div class="hd"><span class="nm">JLPT N3 Quick Check Pack (PDF)</span><span class="pr">¥100</span></div>
         <p class="ds">Maikling 19-pahinang review file: ang 100 pinakamahalagang salitang N3 na may halimbawang pangungusap, 20 pangunahing grammar pattern, at checklist para sa araw ng exam na puwedeng i-print.</p>
         <p class="dnote">Ginawa para sa mga huling araw bago ang exam.</p>
