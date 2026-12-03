@@ -124,7 +124,7 @@
 
   <h1>JLPT N3 စကားလုံး 1,000 လုံး၊<br><span class="accent">အသံ</span>နှင့် ဥပမာဝါကျများပါဝင်သည်။</h1>
   <p class="lead">N3 Tango သည် N3 အတွက်သာ သီးသန့်ပြုလုပ်ထားသော လေ့လာရေးအက်ပ်လေးတစ်ခုဖြစ်သည်။ စံဂျပန်အသံနှင့် ဥပမာဝါကျပါသော စကားလုံး 1,000 လုံးအပြင် JLPT ပုံစံအတိုင်း သဒ္ဒါ၊ နားထောင်ခြင်း၊ စာဖတ်ခြင်းနှင့် စမ်းသပ်စာမေးပွဲများလည်း ပါဝင်သည်။</p>
-  <p class="exam-banner"><b>JLPT စာမေးပွဲက ဒီဇင်ဘာ 6 ရက် — 6 ရက်သာ လိုပါတော့သည်။</b> ¥100 Quick Check Pack နှင့် အခမဲ့ စမ်းသပ်စာမေးပွဲဖြင့် နောက်ဆုံးအကြိမ် ပြန်စစ်ဆေးလိုက်ပါ။</p>
+  <p class="exam-banner" id="exam-banner"><b>JLPT စာမေးပွဲက ဒီဇင်ဘာ 6 ရက် — {days} ရက်သာ လိုပါတော့သည်။</b> ¥100 Quick Check Pack နှင့် အခမဲ့ စမ်းသပ်စာမေးပွဲဖြင့် နောက်ဆုံးအကြိမ် ပြန်စစ်ဆေးလိုက်ပါ။</p>
 
   <div class="shots">
     <img src="/assets/app-card.png" width="640" height="821" loading="lazy" alt="စကားလုံးကတ် မျက်နှာပြင်">
@@ -277,6 +277,22 @@
 <script>
 // Language switcher: remember this page's language, and switch on change (keeps ?ref= etc.).
 (function(){var L='my';var s=document.getElementById('lang-switch');if(!s)return;s.value=L;s.addEventListener('change',function(){var v=s.value;try{localStorage.setItem('n3tango.lang',v)}catch(e){}location.href='/'+v+'/'+location.search;});})();
+</script>
+<script>
+// Exam countdown: days left until JLPT (2026-12-06), counted in Japan time; hide after the exam.
+(function () {
+  try {
+    var el = document.getElementById('exam-banner');
+    if (!el) return;
+    var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    var get = function (t) { for (var i = 0; i < p.length; i++) { if (p[i].type === t) return parseInt(p[i].value, 10); } return NaN; };
+    var today = Date.UTC(get('year'), get('month') - 1, get('day'));
+    var days = Math.round((Date.UTC(2026, 11, 6) - today) / 86400000);
+    if (isNaN(days)) return;
+    if (days < 0) { el.style.display = 'none'; return; }
+    el.innerHTML = el.innerHTML.split('{days}').join(String(days));
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>

@@ -124,7 +124,7 @@
 
   <h1>JLPT N3 का 1,000 शब्द,<br><span class="accent">अडियो</span> र उदाहरण वाक्यसहित।</h1>
   <p class="lead">N3 Tango N3 का लागि मात्र बनाइएको सानो अध्ययन एप हो: मानक जापानी अडियो र उदाहरण वाक्यसहित 1,000 शब्द, साथै JLPT ढाँचामा व्याकरण, सुनाइ, पढाइ र नमुना परीक्षा।</p>
-  <p class="exam-banner"><b>JLPT डिसेम्बर 6 मा — अब 6 दिन मात्र बाँकी।</b> ¥100 को Quick Check Pack र निःशुल्क नमुना परीक्षाले अन्तिम तयारी जाँच गर्नुहोस्।</p>
+  <p class="exam-banner" id="exam-banner"><b>JLPT डिसेम्बर 6 मा — अब {days} दिन मात्र बाँकी।</b> ¥100 को Quick Check Pack र निःशुल्क नमुना परीक्षाले अन्तिम तयारी जाँच गर्नुहोस्।</p>
 
   <div class="shots">
     <img src="/assets/app-card.png" width="640" height="821" loading="lazy" alt="शब्द कार्ड स्क्रिन">
@@ -277,6 +277,22 @@
 <script>
 // Language switcher: remember this page's language, and switch on change (keeps ?ref= etc.).
 (function(){var L='ne';var s=document.getElementById('lang-switch');if(!s)return;s.value=L;s.addEventListener('change',function(){var v=s.value;try{localStorage.setItem('n3tango.lang',v)}catch(e){}location.href='/'+v+'/'+location.search;});})();
+</script>
+<script>
+// Exam countdown: days left until JLPT (2026-12-06), counted in Japan time; hide after the exam.
+(function () {
+  try {
+    var el = document.getElementById('exam-banner');
+    if (!el) return;
+    var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    var get = function (t) { for (var i = 0; i < p.length; i++) { if (p[i].type === t) return parseInt(p[i].value, 10); } return NaN; };
+    var today = Date.UTC(get('year'), get('month') - 1, get('day'));
+    var days = Math.round((Date.UTC(2026, 11, 6) - today) / 86400000);
+    if (isNaN(days)) return;
+    if (days < 0) { el.style.display = 'none'; return; }
+    el.innerHTML = el.innerHTML.split('{days}').join(String(days));
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>

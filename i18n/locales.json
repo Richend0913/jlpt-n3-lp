@@ -143,15 +143,15 @@
     "tl": "Hindi kailangan ng app store — idagdag ito sa Home Screen at gagana itong parang app, kahit offline."
   },
   "exam_banner": {
-    "ja": "<b>JLPT本番は12月6日、あと6日。</b>¥100の Quick Check Pack と無料の模擬試験で、最後の仕上げを。",
-    "en": "<b>JLPT is on December 6 — just 6 days left.</b> Do your final check with the ¥100 Quick Check Pack and the free mock test.",
-    "vi": "<b>Kỳ thi JLPT ngày 6/12 — chỉ còn 6 ngày.</b> Hãy ôn lại lần cuối với Quick Check Pack ¥100 và đề thi thử miễn phí.",
-    "id": "<b>JLPT tanggal 6 Desember — tinggal 6 hari lagi.</b> Lakukan pengecekan terakhir dengan Quick Check Pack ¥100 dan tes simulasi gratis.",
-    "ne": "<b>JLPT डिसेम्बर 6 मा — अब 6 दिन मात्र बाँकी।</b> ¥100 को Quick Check Pack र निःशुल्क नमुना परीक्षाले अन्तिम तयारी जाँच गर्नुहोस्।",
-    "my": "<b>JLPT စာမေးပွဲက ဒီဇင်ဘာ 6 ရက် — 6 ရက်သာ လိုပါတော့သည်။</b> ¥100 Quick Check Pack နှင့် အခမဲ့ စမ်းသပ်စာမေးပွဲဖြင့် နောက်ဆုံးအကြိမ် ပြန်စစ်ဆေးလိုက်ပါ။",
-    "zh": "<b>JLPT 考试在 12 月 6 日，只剩 6 天。</b>用 ¥100 的 Quick Check Pack 和免费模拟考试，做好最后的查漏补缺。",
-    "ko": "<b>JLPT 시험은 12월 6일, 이제 6일 남았습니다.</b> ¥100 Quick Check Pack과 무료 모의고사로 마지막 점검을 하세요.",
-    "tl": "<b>Sa Disyembre 6 na ang JLPT — 6 na araw na lang.</b> Gawin ang huling review gamit ang ¥100 Quick Check Pack at ang libreng mock test."
+    "ja": "<b>JLPT本番は12月6日、あと{days}日。</b>¥100の Quick Check Pack と無料の模擬試験で、最後の仕上げを。",
+    "en": "<b>JLPT is on December 6 — just {days} days left.</b> Do your final check with the ¥100 Quick Check Pack and the free mock test.",
+    "vi": "<b>Kỳ thi JLPT ngày 6/12 — chỉ còn {days} ngày.</b> Hãy ôn lại lần cuối với Quick Check Pack ¥100 và đề thi thử miễn phí.",
+    "id": "<b>JLPT tanggal 6 Desember — tinggal {days} hari lagi.</b> Lakukan pengecekan terakhir dengan Quick Check Pack ¥100 dan tes simulasi gratis.",
+    "ne": "<b>JLPT डिसेम्बर 6 मा — अब {days} दिन मात्र बाँकी।</b> ¥100 को Quick Check Pack र निःशुल्क नमुना परीक्षाले अन्तिम तयारी जाँच गर्नुहोस्।",
+    "my": "<b>JLPT စာမေးပွဲက ဒီဇင်ဘာ 6 ရက် — {days} ရက်သာ လိုပါတော့သည်။</b> ¥100 Quick Check Pack နှင့် အခမဲ့ စမ်းသပ်စာမေးပွဲဖြင့် နောက်ဆုံးအကြိမ် ပြန်စစ်ဆေးလိုက်ပါ။",
+    "zh": "<b>JLPT 考试在 12 月 6 日，只剩 {days} 天。</b>用 ¥100 的 Quick Check Pack 和免费模拟考试，做好最后的查漏补缺。",
+    "ko": "<b>JLPT 시험은 12월 6일, 이제 {days}일 남았습니다.</b> ¥100 Quick Check Pack과 무료 모의고사로 마지막 점검을 하세요.",
+    "tl": "<b>Sa Disyembre 6 na ang JLPT — {days} na araw na lang.</b> Gawin ang huling review gamit ang ¥100 Quick Check Pack at ang libreng mock test."
   },
   "shot1_alt": {
     "ja": "単語カード画面",
