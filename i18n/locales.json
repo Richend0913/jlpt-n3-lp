@@ -878,5 +878,137 @@
     "zh": "运营：MIMORIA Inc.（株式会社MIMORIA）— 联系方式：",
     "ko": "운영: MIMORIA Inc. (株式会社MIMORIA) — 문의:",
     "tl": "Pinapatakbo ng MIMORIA Inc. (株式会社MIMORIA) — Kontak:"
+  },
+  "buy_title": {
+    "ja": "購入の前に、1つだけ確認｜N3 Tango Premium",
+    "en": "One thing to check before you buy | N3 Tango Premium",
+    "vi": "Kiểm tra 1 điều trước khi mua | N3 Tango Premium",
+    "id": "Satu hal yang perlu dicek sebelum membeli | N3 Tango Premium",
+    "ne": "किन्नुअघि एउटा कुरा जाँच्नुहोस् | N3 Tango Premium",
+    "my": "မဝယ်မီ တစ်ခုသာ စစ်ဆေးပါ | N3 Tango Premium",
+    "zh": "购买前，请确认一件事｜N3 Tango Premium",
+    "ko": "구매 전에 한 가지만 확인하세요 | N3 Tango Premium",
+    "tl": "Isang bagay na dapat tiyakin bago bumili | N3 Tango Premium"
+  },
+  "buy_meta_desc": {
+    "ja": "購入前に確認：Premiumは購入メールとアプリ登録メールが同じだと自動で有効になります。",
+    "en": "Before you buy: Premium unlocks automatically when your purchase email matches your app sign-up email.",
+    "vi": "Trước khi mua: Premium tự động kích hoạt khi email mua hàng trùng với email đăng ký ứng dụng.",
+    "id": "Sebelum membeli: Premium aktif otomatis jika email pembelian sama dengan email pendaftaran aplikasi.",
+    "ne": "किन्नुअघि: किन्दा प्रयोग गरेको इमेल र एपमा दर्ता गरेको इमेल एउटै भए Premium आफैं सक्रिय हुन्छ।",
+    "my": "မဝယ်မီ- ဝယ်ယူသည့်အီးမေးလ်နှင့် အက်ပ်မှတ်ပုံတင်အီးမေးလ် တူညီပါက Premium အလိုအလျောက် ဖွင့်ပေးပါမည်။",
+    "zh": "购买前请确认：购买邮箱与应用注册邮箱相同时，Premium 会自动开通。",
+    "ko": "구매 전 확인: 구매 이메일과 앱 가입 이메일이 같으면 Premium이 자동으로 활성화됩니다.",
+    "tl": "Bago bumili: awtomatikong mag-a-activate ang Premium kapag pareho ang email ng pagbili at ang email ng account sa app."
+  },
+  "buy_h1": {
+    "ja": "購入の前に、1つだけ確認",
+    "en": "One thing to check before you buy",
+    "vi": "Kiểm tra 1 điều trước khi mua",
+    "id": "Satu hal yang perlu dicek sebelum membeli",
+    "ne": "किन्नुअघि एउटा कुरा जाँच्नुहोस्",
+    "my": "မဝယ်မီ တစ်ခုသာ စစ်ဆေးပါ",
+    "zh": "购买前，请确认一件事",
+    "ko": "구매 전에 한 가지만 확인하세요",
+    "tl": "Isang bagay na dapat tiyakin bago bumili"
+  },
+  "buy_lead": {
+    "ja": "N3 Tango Premium は買い切り $29.99（サブスクではありません）。全1,000語・文法・リスニング・読解・模試が、ずっと使えるようになります。",
+    "en": "N3 Tango Premium is a one-time purchase of $29.99 (not a subscription). Get lifetime access to all 1,000 words, grammar, listening, reading and mock exams.",
+    "vi": "N3 Tango Premium là gói mua một lần $29.99 (không phải thuê bao). Dùng mãi mãi toàn bộ 1.000 từ, ngữ pháp, nghe, đọc hiểu và đề thi thử.",
+    "id": "N3 Tango Premium adalah pembelian sekali bayar $29.99 (bukan langganan). Akses selamanya ke 1.000 kosakata, tata bahasa, mendengar, membaca, dan ujian simulasi.",
+    "ne": "N3 Tango Premium एक पटक मात्र तिर्ने $29.99 हो (सब्सक्रिप्सन होइन)। सबै 1,000 शब्द, व्याकरण, सुनाइ, पढाइ र नमुना परीक्षा सधैंका लागि प्रयोग गर्न सकिन्छ।",
+    "my": "N3 Tango Premium သည် တစ်ကြိမ်ဝယ် $29.99 ဖြစ်သည် (လစဉ်ကြေး မဟုတ်ပါ)။ စကားလုံး 1,000 လုံး၊ သဒ္ဒါ၊ နားထောင်ခြင်း၊ စာဖတ်ခြင်းနှင့် စမ်းသပ်စာမေးပွဲများကို အမြဲတမ်း အသုံးပြုနိုင်ပါသည်။",
+    "zh": "N3 Tango Premium 一次性买断 $29.99（不是订阅）。全部 1,000 个单词、语法、听力、阅读和模拟考试，永久可用。",
+    "ko": "N3 Tango Premium은 1회 구매 $29.99입니다(구독이 아닙니다). 1,000단어 전체, 문법, 청해, 독해, 모의고사를 계속 이용할 수 있습니다.",
+    "tl": "Ang N3 Tango Premium ay isang beses na bayad na $29.99 (hindi subscription). Magagamit mo habambuhay ang lahat ng 1,000 salita, grammar, listening, reading at mock exam."
+  },
+  "buy_step1": {
+    "ja": "下のボタンから支払いページ（Stripe）へ進む",
+    "en": "Tap the button below to go to the payment page (Stripe)",
+    "vi": "Nhấn nút bên dưới để đến trang thanh toán (Stripe)",
+    "id": "Ketuk tombol di bawah untuk ke halaman pembayaran (Stripe)",
+    "ne": "तलको बटनबाट भुक्तानी पेज (Stripe) मा जानुहोस्",
+    "my": "အောက်ပါခလုတ်မှ ငွေပေးချေမှုစာမျက်နှာ (Stripe) သို့ သွားပါ",
+    "zh": "点击下方按钮，前往支付页面（Stripe）",
+    "ko": "아래 버튼을 눌러 결제 페이지(Stripe)로 이동",
+    "tl": "Pindutin ang button sa ibaba para pumunta sa payment page (Stripe)"
+  },
+  "buy_step2": {
+    "ja": "カードまたは Apple Pay で支払う",
+    "en": "Pay by card or Apple Pay",
+    "vi": "Thanh toán bằng thẻ hoặc Apple Pay",
+    "id": "Bayar dengan kartu atau Apple Pay",
+    "ne": "कार्ड वा Apple Pay बाट तिर्नुहोस्",
+    "my": "ကတ် သို့မဟုတ် Apple Pay ဖြင့် ပေးချေပါ",
+    "zh": "使用银行卡或 Apple Pay 支付",
+    "ko": "카드 또는 Apple Pay로 결제",
+    "tl": "Magbayad gamit ang card o Apple Pay"
+  },
+  "buy_step3": {
+    "ja": "アプリに戻り、購入に使ったメールでログインすると Premium が自動で有効になります（未登録の方は、<span class=\"nw\">そのメールで登録してください</span>）",
+    "en": "Return to the app and sign in with the email you paid with. Premium turns on automatically (no account yet? Sign up with that email)",
+    "vi": "Quay lại ứng dụng và đăng nhập bằng email đã dùng để mua, Premium sẽ tự động kích hoạt (nếu chưa có tài khoản, hãy đăng ký bằng email đó)",
+    "id": "Kembali ke aplikasi dan masuk dengan email yang dipakai untuk membeli, Premium aktif otomatis (belum punya akun? Daftar dengan email itu)",
+    "ne": "एपमा फर्केर किन्दा प्रयोग गरेको इमेलबाट लगइन गर्नुहोस्, Premium आफैं सक्रिय हुन्छ (खाता छैन भने त्यही इमेलबाट दर्ता गर्नुहोस्)",
+    "my": "အက်ပ်သို့ ပြန်သွားပြီး ဝယ်ယူရာတွင် သုံးသည့်အီးမေးလ်ဖြင့် ဝင်ရောက်ပါက Premium အလိုအလျောက် ဖွင့်ပါမည် (အကောင့်မရှိသေးပါက ထိုအီးမေးလ်ဖြင့် မှတ်ပုံတင်ပါ)",
+    "zh": "回到应用，用购买时的邮箱登录，Premium 会自动开通（尚未注册的话，请用该邮箱注册）",
+    "ko": "앱으로 돌아가 구매에 사용한 이메일로 로그인하면 Premium이 자동으로 활성화됩니다(미가입이라면 그 이메일로 가입하세요)",
+    "tl": "Bumalik sa app at mag-log in gamit ang email na ginamit sa pagbili. Awtomatikong mag-a-activate ang Premium (wala pang account? Mag-sign up gamit ang email na iyon)"
+  },
+  "buy_warn": {
+    "ja": "購入に使うメールアドレスは、アプリの登録メールと<span class=\"nw\">必ず同じものにしてください。</span><span class=\"nw\">違うメールで購入すると、</span><span class=\"nw\">Premiumが自動で連携されません。</span>",
+    "en": "Use the same email address for your purchase as for your app account. If you buy with a different email, Premium will not be linked automatically.",
+    "vi": "Email dùng để mua phải trùng với email đăng ký ứng dụng. Nếu mua bằng email khác, Premium sẽ không được liên kết tự động.",
+    "id": "Email untuk membeli harus sama dengan email akun aplikasi. Jika membeli dengan email lain, Premium tidak akan terhubung otomatis.",
+    "ne": "किन्दा प्रयोग गर्ने इमेल एपमा दर्ता गरेको इमेलसँग अनिवार्य रूपमा एउटै हुनुपर्छ। फरक इमेलबाट किन्नुभयो भने Premium आफैं जोडिँदैन।",
+    "my": "ဝယ်ယူရာတွင် သုံးသည့်အီးမေးလ်ကို အက်ပ်မှတ်ပုံတင်အီးမေးလ်နှင့် မဖြစ်မနေ တူညီအောင် သုံးပါ။ အခြားအီးမေးလ်ဖြင့် ဝယ်ပါက Premium အလိုအလျောက် ချိတ်ဆက်မည် မဟုတ်ပါ။",
+    "zh": "购买时使用的邮箱，务必与应用的注册邮箱相同。用其他邮箱购买，Premium 不会自动关联。",
+    "ko": "구매에 사용하는 이메일은 반드시 앱 가입 이메일과 같아야 합니다. 다른 이메일로 구매하면 Premium이 자동으로 연동되지 않습니다.",
+    "tl": "Gamitin sa pagbili ang parehong email ng iyong account sa app. Kung ibang email ang ginamit, hindi awtomatikong mali-link ang Premium."
+  },
+  "buy_btn": {
+    "ja": "Stripeで購入する（$29.99）",
+    "en": "Buy with Stripe ($29.99)",
+    "vi": "Mua qua Stripe ($29.99)",
+    "id": "Beli lewat Stripe ($29.99)",
+    "ne": "Stripe बाट किन्नुहोस् ($29.99)",
+    "my": "Stripe ဖြင့် ဝယ်ရန် ($29.99)",
+    "zh": "通过 Stripe 购买（$29.99）",
+    "ko": "Stripe로 구매하기 ($29.99)",
+    "tl": "Bumili sa Stripe ($29.99)"
+  },
+  "buy_help_pre": {
+    "ja": "連携されない場合は ",
+    "en": "If Premium is not linked, contact us at ",
+    "vi": "Nếu chưa được liên kết, hãy liên hệ ",
+    "id": "Jika tidak terhubung, hubungi ",
+    "ne": "जोडिएन भने ",
+    "my": "ချိတ်ဆက်မရပါက ",
+    "zh": "如未关联，请联系 ",
+    "ko": "연동되지 않으면 ",
+    "tl": "Kung hindi na-link, makipag-ugnayan sa "
+  },
+  "buy_help_post": {
+    "ja": " までご連絡ください。購入時のメールアドレスをお知らせいただければ、手動で有効化します。",
+    "en": ". Tell us the email you paid with and we will activate it manually.",
+    "vi": ". Cho chúng tôi biết email bạn đã dùng để mua, chúng tôi sẽ kích hoạt thủ công.",
+    "id": ". Beri tahu email yang dipakai saat membeli, kami akan mengaktifkannya secara manual.",
+    "ne": " मा सम्पर्क गर्नुहोस्। किन्दा प्रयोग गरेको इमेल बताउनुभयो भने हामी म्यानुअल रूपमा सक्रिय गरिदिन्छौं।",
+    "my": " သို့ ဆက်သွယ်ပါ။ ဝယ်ယူရာတွင် သုံးသည့်အီးမေးလ်ကို ပြောပြပါက လက်ဖြင့် ဖွင့်ပေးပါမည်။",
+    "zh": "。告诉我们购买时使用的邮箱，我们会为您手动开通。",
+    "ko": "로 연락해 주세요. 구매 시 이메일 주소를 알려 주시면 수동으로 활성화해 드립니다.",
+    "tl": ". Sabihin sa amin ang email na ginamit sa pagbili at manu-mano namin itong ia-activate."
+  },
+  "buy_back": {
+    "ja": "トップページに戻る",
+    "en": "Back to the top page",
+    "vi": "Quay lại trang chủ",
+    "id": "Kembali ke halaman utama",
+    "ne": "मुख्य पेजमा फर्कनुहोस्",
+    "my": "ပင်မစာမျက်နှာသို့ ပြန်သွားရန်",
+    "zh": "返回首页",
+    "ko": "메인 페이지로 돌아가기",
+    "tl": "Bumalik sa pangunahing page"
   }
 }

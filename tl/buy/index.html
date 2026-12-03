@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1526">
+<link rel="icon" type="image/png" sizes="192x192" href="/app/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icons/apple-touch-icon.png">
+<title>Isang bagay na dapat tiyakin bago bumili | N3 Tango Premium</title>
+<meta name="description" content="Bago bumili: awtomatikong mag-a-activate ang Premium kapag pareho ang email ng pagbili at ang email ng account sa app.">
+<link rel="canonical" href="https://n3.mimoria.jp/tl/buy/">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,"Segoe UI",Roboto,"Hiragino Sans",sans-serif; background:#0d1526; color:#f2f5fa; line-height:1.7; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+  header { padding:20px 0; font-weight:800; font-size:20px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  header .accent { color:#ff7a1a; }
+  #lang-switch { font:inherit; font-size:14px; font-weight:700; color:#f2f5fa; background:#101f3a; border:1px solid #ff7a1a; border-radius:999px; padding:6px 30px 6px 14px; cursor:pointer; max-width:52%; -webkit-appearance:none; appearance:none; background-image:linear-gradient(45deg,transparent 50%,#ff7a1a 50%),linear-gradient(135deg,#ff7a1a 50%,transparent 50%); background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%; background-size:5px 5px,5px 5px; background-repeat:no-repeat; }
+  #lang-switch:focus-visible { outline:2px solid #ffb066; outline-offset:2px; }
+  #lang-switch option { background:#101f3a; color:#f2f5fa; }
+  main { padding-bottom:40px; }
+  h1 { font-size:32px; line-height:1.3; font-weight:900; margin-top:14px; }
+  .lead { margin-top:16px; color:#c7d3e6; font-size:16.5px; }
+  .steps { margin-top:22px; padding-left:0; list-style:none; counter-reset:st; display:flex; flex-direction:column; gap:10px; }
+  .steps li { counter-increment:st; position:relative; background:#101f3a; border:1px solid #22365c; border-radius:12px; padding:14px 16px 14px 56px; font-size:15.5px; color:#dbe5f2; }
+  .steps li::before { content:counter(st); position:absolute; left:16px; top:13px; width:28px; height:28px; border-radius:50%; background:#ff7a1a; color:#fff; font-weight:900; font-size:15px; line-height:28px; text-align:center; }
+  .honest { margin-top:22px; background:#2a1a08; border:1px solid #7a4a12; border-radius:12px; padding:18px 20px; font-size:16px; color:#f2f5fa; }
+  .honest b { color:#ffb066; }
+  .buybox { margin-top:24px; text-align:center; }
+  .trybtn { display:inline-block; background:#ff7a1a; color:#fff; font-weight:800; font-size:18px; text-decoration:none; padding:15px 34px; border-radius:10px; }
+  .trybtn.big { font-size:20px; padding:18px 40px; }
+  .trybtn.ghost { background:transparent; border:2px solid #ff7a1a; padding:11px 26px; font-size:16px; }
+  .help { margin-top:16px; font-size:14.5px; color:#c7d3e6; }
+  .help a { color:#ffb066; }
+  .back { margin-top:28px; padding-top:24px; border-top:1px solid #1b2a47; display:flex; flex-wrap:wrap; gap:12px; justify-content:center; align-items:center; }
+  .back .home { color:#9fb2cc; font-size:15px; }
+  @media (max-width:680px){ h1{font-size:26px} .trybtn.big{display:block; padding:16px 20px} }
+  .nw { white-space: nowrap; }
+  html[lang="ja"] body { word-break: auto-phrase; line-break: strict; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span class="brand">N3 <span class="accent">Tango</span></span><select id="lang-switch" aria-label="Wika">
+    <option value="ja" lang="ja">日本語</option>
+    <option value="en" lang="en">English</option>
+    <option value="vi" lang="vi">Tiếng Việt</option>
+    <option value="id" lang="id">Bahasa Indonesia</option>
+    <option value="ne" lang="ne">नेपाली</option>
+    <option value="my" lang="my">မြန်မာဘာသာ</option>
+    <option value="zh" lang="zh">中文</option>
+    <option value="ko" lang="ko">한국어</option>
+    <option value="tl" lang="tl" selected>Tagalog</option>
+  </select></header>
+
+  <main>
+    <h1>Isang bagay na dapat tiyakin bago bumili</h1>
+    <p class="lead">Ang N3 Tango Premium ay isang beses na bayad na $29.99 (hindi subscription). Magagamit mo habambuhay ang lahat ng 1,000 salita, grammar, listening, reading at mock exam.</p>
+
+    <ol class="steps">
+      <li>Pindutin ang button sa ibaba para pumunta sa payment page (Stripe)</li>
+      <li>Magbayad gamit ang card o Apple Pay</li>
+      <li>Bumalik sa app at mag-log in gamit ang email na ginamit sa pagbili. Awtomatikong mag-a-activate ang Premium (wala pang account? Mag-sign up gamit ang email na iyon)</li>
+    </ol>
+
+    <p class="honest"><b>⚠</b> Gamitin sa pagbili ang parehong email ng iyong account sa app. Kung ibang email ang ginamit, hindi awtomatikong mali-link ang Premium.</p>
+
+    <div class="buybox">
+      <a class="trybtn big" id="stripe-btn" data-buy href="https://buy.stripe.com/dRm5kCcCz5bg84c3nl9Zm02">Bumili sa Stripe ($29.99)</a>
+      <p class="help">Kung hindi na-link, makipag-ugnayan sa <a href="mailto:info@mimoria.jp">info@mimoria.jp</a>. Sabihin sa amin ang email na ginamit sa pagbili at manu-mano namin itong ia-activate.</p>
+    </div>
+
+    <div class="back">
+      <a class="home" href="/tl/">Bumalik sa pangunahing page</a>
+      <a class="trybtn ghost" href="/app/">Buksan ang app (libreng unit)</a>
+    </div>
+  </main>
+</div>
+<script>
+// Signed-in app account on this origin: tag the Stripe link directly (same script as the LP), so a signed-in visitor who lands here without query parameters still gets auto-linked.
+(function(){try{var a=JSON.parse(localStorage.getItem('n3tango.account.v1'));if(!a||!a.token||!(a.exp*1000>Date.now()))return;var p=a.token.split('.')[1].replace(/-/g,'+').replace(/_/g,'/');var sub=JSON.parse(atob(p+'==='.slice((p.length+3)%4))).sub;if(typeof sub!=='string'||!sub)return;document.querySelectorAll('a[data-buy]').forEach(function(l){l.href=l.href.split('?')[0]+'?client_reference_id='+encodeURIComponent(sub)+(a.email?'&prefilled_email='+encodeURIComponent(a.email):'');});}catch(e){}})();
+</script>
+<script>
+// Carry the LP's signed-in tagging (client_reference_id / prefilled_email) through to Stripe, so the purchase still unlocks Premium automatically.
+(function(){try{var q=new URLSearchParams(location.search),c=q.get('client_reference_id'),m=q.get('prefilled_email');if(!c&&!m)return;var b=document.getElementById('stripe-btn');if(!b)return;var p=[];if(c)p.push('client_reference_id='+encodeURIComponent(c));if(m)p.push('prefilled_email='+encodeURIComponent(m));b.href=b.href.split('?')[0]+'?'+p.join('&');}catch(e){}})();
+</script>
+<script>
+// Language switcher: remember this page's language, and switch to the same page in the chosen language (keeps the query).
+(function(){var L='tl';var s=document.getElementById('lang-switch');if(!s)return;s.value=L;s.addEventListener('change',function(){var v=s.value;try{localStorage.setItem('n3tango.lang',v)}catch(e){}location.href='/'+v+'/buy/'+location.search;});})();
+</script>
+</body>
+</html>

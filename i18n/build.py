@@ -2,6 +2,7 @@
 """Build the multilingual LP.
 
   i18n/template.html + i18n/locales.json  ->  <lang>/index.html  (9 languages)
+  i18n/buy.html      + i18n/locales.json  ->  <lang>/buy/index.html  (pre-purchase explainer)
   i18n/gate.html                          ->  index.html         (root language gate)
   sitemap.xml                             ->  adds/refreshes the 9 language URLs
 
@@ -73,24 +74,42 @@ def check_locales(loc):
         sys.exit('locales.json problems:\n  ' + '\n  '.join(errors))
 
 
+# Attribute-context keys are escaped for quotes; *title keys go into <title> (no quote escaping);
+# everything else is an HTML fragment.
+ATTR_KEYS = {'meta_desc', 'og_title', 'og_desc', 'lang_switch_label', 'buy_meta_desc'}
+TITLE_KEYS = {'title', 'buy_title'}
+
+
+def page_values(loc, l):
+    vals = {}
+    for key, per in loc.items():
+        v = per[l]
+        if key in TITLE_KEYS:
+            v = html.escape(html.unescape(v), quote=False)
+        elif key in ATTR_KEYS:
+            v = html.escape(html.unescape(v), quote=True)
+        vals[key] = v
+    vals['lang'] = l
+    vals['hreflang_links'] = hreflang_links()
+    vals['lang_options'] = '\n'.join(
+        f'    <option value="{o}" lang="{o}"{" selected" if o == l else ""}>{NATIVE[o]}</option>'
+        for o in LANGS)
+    return vals
+
+
 def build_pages(loc):
     tpl = read(os.path.join(HERE, 'template.html'))
-    # Attribute-context keys are escaped for quotes; everything else is an HTML fragment.
-    attr_keys = {'title', 'meta_desc', 'og_title', 'og_desc', 'lang_switch_label'}
     for l in LANGS:
-        vals = {}
-        for key, per in loc.items():
-            v = per[l]
-            if key in attr_keys:
-                v = html.escape(html.unescape(v), quote=True) if key != 'title' else html.escape(html.unescape(v), quote=False)
-            vals[key] = v
-        vals['lang'] = l
-        vals['hreflang_links'] = hreflang_links()
-        vals['lang_options'] = '\n'.join(
-            f'    <option value="{o}" lang="{o}"{" selected" if o == l else ""}>{NATIVE[o]}</option>'
-            for o in LANGS)
-        write(os.path.join(ROOT, l, 'index.html'), fill(tpl, vals, f'template[{l}]'))
+        write(os.path.join(ROOT, l, 'index.html'), fill(tpl, page_values(loc, l), f'template[{l}]'))
         print(f'wrote {l}/index.html')
+
+
+def build_buy(loc):
+    """Pre-purchase explainer: i18n/buy.html -> <lang>/buy/index.html."""
+    tpl = read(os.path.join(HERE, 'buy.html'))
+    for l in LANGS:
+        write(os.path.join(ROOT, l, 'buy', 'index.html'), fill(tpl, page_values(loc, l), f'buy[{l}]'))
+        print(f'wrote {l}/buy/index.html')
 
 
 def build_gate():
@@ -130,6 +149,7 @@ def main():
     loc = json.loads(read(os.path.join(HERE, 'locales.json')))
     check_locales(loc)
     build_pages(loc)
+    build_buy(loc)
     build_gate()
     update_sitemap()
 
