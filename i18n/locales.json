@@ -66,7 +66,7 @@
     "tl": "Wika"
   },
   "hero_h1": {
-    "ja": "JLPT N3の単語1,000語を、<br><span class=\"accent\">音声</span>と例文で。",
+    "ja": "JLPT N3の単語<span class=\"nw\">1,000語を、</span><br><span class=\"nw\"><span class=\"accent\">音声</span>と例文で</span>。",
     "en": "1,000 JLPT N3 words,<br>with <span class=\"accent\">audio</span> and example sentences.",
     "vi": "1,000 từ vựng JLPT N3,<br>có <span class=\"accent\">âm thanh</span> và câu ví dụ.",
     "id": "1,000 kosakata JLPT N3,<br>lengkap dengan <span class=\"accent\">audio</span> dan contoh kalimat.",
@@ -99,7 +99,7 @@
     "tl": "Kunin ang Premium — $29.99, isang bayad lang"
   },
   "cta_open": {
-    "ja": "アプリを開く（無料ユニット）",
+    "ja": "<span class=\"nw\">アプリを開く</span><span class=\"nw\">（無料ユニット）</span>",
     "en": "Open the app (free units)",
     "vi": "Mở ứng dụng (bài học miễn phí)",
     "id": "Buka aplikasi (unit gratis)",
@@ -110,7 +110,7 @@
     "tl": "Buksan ang app (libreng unit)"
   },
   "try_desc": {
-    "ja": "音声・クイズ・間隔反復つきのN3単語1,000語を、ブラウザでそのまま。インストールは不要です。",
+    "ja": "音声・クイズ・間隔反復つきのN3単語<span class=\"nw\">1,000語を、</span>ブラウザでそのまま。インストールは不要です。",
     "en": "1,000 N3 words with audio, quizzes and spaced repetition — right in your browser, no install.",
     "vi": "1,000 từ N3 có âm thanh, bài kiểm tra nhanh và ôn tập ngắt quãng — học ngay trên trình duyệt, không cần cài đặt.",
     "id": "1,000 kosakata N3 dengan audio, kuis, dan pengulangan berjarak — langsung di browser, tanpa instal.",
